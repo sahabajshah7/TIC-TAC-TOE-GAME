@@ -1,0 +1,123 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Arial', sans-serif;
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.game-card {
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(10px);
+  padding: 30px;
+  border-radius: 25px;
+  box-shadow: 0 0 30px rgba(236, 72, 153, 0.5);
+  text-align: center;
+  width: 360px;
+}
+
+h1 {
+  border-bottom: 3px solid white
+  font-size: 3rem;
+  font-weight: 900;
+  background: linear-gradient(to right, #ec4899, #a855f7);
+  -webkit-background-clip: text;
+  color: transparent;
+  padding: 1rem 0;
+  border-radius: 15px;
+  background-color: rgba(255, 255, 255, 0);
+  margin-bottom: 1.5rem;
+}
+
+#status {
+  font-size: 1.5rem;
+  color: #facc15;
+  margin-bottom: 1rem;
+  font-weight: bold;
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.8rem;
+  margin-bottom: 1.5rem;
+}
+
+.box {
+  height: 12vmin;
+  width: 12vmin;
+  border-radius: 1rem;
+  border: none;
+  box-shadow: 0 0 1rem rgba(0,0,0,0.3);
+  font-size: 8vmin;
+  font-weight: 900;
+  color: gold;
+  background: linear-gradient(135deg, #a855f7, #ec4899);
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.box:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 20px #ec4899;
+}
+
+.box:active {
+  transform: scale(0.95);
+}
+
+#reset-btn, #new-btn {
+  margin-top: 1rem;
+  padding: 1rem 2rem;
+  font-size: 1.1rem;
+  font-weight: bold;
+  border: none;
+  border-radius: 1.2rem;
+  color: white;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+#reset-btn {
+  background: linear-gradient(to right, #3b82f6, #06b6d4);
+}
+
+#reset-btn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 20px #3b82f6;
+}
+
+#new-btn {
+  background: linear-gradient(to right, #22c55e, #16a34a);
+}
+
+#new-btn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 20px #22c55e;
+}
+
+.msg-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.hide {
+  display: none;
+}
+
+#msg {
+  font-size: 1.5rem;
+  color: #ffffc7;
+  font-weight: bold;
+}
+
